@@ -3,51 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmed Muse Farah | Python Backend Developer</title>
-    <meta name="description" content="Ahmed Muse Farah — Python Backend (FastAPI) developer, data analysis and full-stack. B.Sc. in Computer Applications based in Mogadishu, Somalia.">
-    <meta property="og:title" content="Ahmed Muse Farah | Python Backend Developer">
-    <meta property="og:description" content="Portfolio and CV of Ahmed Muse Farah: Python, FastAPI, PostgreSQL, data analysis and mentoring.">
+    <title>Ahmed Muse Farah | Software Engineer · IT Support · Mentor</title>
+    <meta name="description" content="Ahmed Muse Farah — Software Engineer (Python, FastAPI), IT Support Specialist and Mentor based in Mogadishu, Somalia.">
+    <meta property="og:title" content="Ahmed Muse Farah | Software Engineer · IT Support · Mentor">
+    <meta property="og:description" content="Portfolio of Ahmed Muse Farah: Python, FastAPI, PostgreSQL, BaraxBot, IT support and mentoring.">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#02060E">
+    <meta name="theme-color" content="#050806">
 
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
-        tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Space Grotesk', 'Inter', 'sans-serif'] } } } }
+        tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Inter', 'sans-serif'], mono: ['JetBrains Mono', 'ui-monospace', 'monospace'] } } } }
     </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
     <style>
-        /* ============ Forest Noir palette: #02060E (noir) + #007D10 (forest green) ============ */
+        /* ============ Lime Noir palette (ppkr style): near-black + lime green ============ */
         :root {
-            --bg: #f1f7f2;
-            --text: #04130a;
-            --muted: #3f5a47;
-            --card: rgba(255, 255, 255, 0.85);
-            --border: rgba(2, 6, 14, 0.1);
-            --chip: rgba(0, 125, 16, 0.09);
-            --g1: #007D10;
-            --g2: #0b5d1e;
-            --accent: #007D10;
-            --btn: linear-gradient(120deg, #007D10, #0aa31f);
-            --shadow: 0 10px 40px -12px rgba(0, 125, 16, 0.3);
-            --glow: rgba(0, 125, 16, .55);
+            --bg: #f3f6ee;
+            --text: #0b1405;
+            --muted: #55654f;
+            --card: linear-gradient(160deg, rgba(255,255,255,.95), rgba(255,255,255,.78));
+            --border: rgba(11, 20, 5, 0.1);
+            --chip: rgba(77, 138, 0, 0.1);
+            --accent: #3f7a00;
+            --lime: #b6f23c;
+            --lime-2: #9be22a;
+            --btn: linear-gradient(180deg, #c6f75f, #a6e836);
+            --btn-ink: #0a1203;
+            --shadow: 0 10px 40px -16px rgba(40, 80, 0, 0.25);
+            --glow: rgba(150, 220, 40, .5);
         }
         .dark {
-            --bg: #02060E;
-            --text: #e9f5ec;
-            --muted: #9db5a3;
-            --card: rgba(255, 255, 255, 0.04);
+            --bg: #050806;
+            --text: #eef6e8;
+            --muted: #8d9d8c;
+            --card: linear-gradient(160deg, rgba(255,255,255,.05), rgba(255,255,255,.015));
             --border: rgba(255, 255, 255, 0.09);
-            --chip: rgba(0, 125, 16, 0.2);
-            --g1: #86efac;
-            --g2: #22c55e;
-            --accent: #3ddc54;
-            --btn: linear-gradient(120deg, #007D10, #00a516);
-            --shadow: 0 10px 50px -15px rgba(0, 0, 0, 0.9);
-            --glow: rgba(0, 125, 16, .7);
+            --chip: rgba(182, 242, 60, 0.08);
+            --accent: #b6f23c;
+            --shadow: 0 20px 60px -24px rgba(0, 0, 0, 0.95);
+            --glow: rgba(182, 242, 60, .35);
         }
         html { scroll-padding-top: 90px; }
         body {
@@ -58,103 +57,114 @@
             -webkit-font-smoothing: antialiased;
             overflow-x: hidden;
         }
-        ::selection { background: #007D10; color: #fff; }
-        .font-display { font-family: 'Space Grotesk', 'Inter', sans-serif; }
+        ::selection { background: #b6f23c; color: #0a1203; }
+        .font-display { font-family: 'Inter', sans-serif; font-weight: 800; letter-spacing: -0.045em; }
+        .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
         .muted { color: var(--muted); }
         .accent { color: var(--accent); }
+        .lime { color: var(--accent); }
 
-        /* Scroll progress bar */
-        #progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 100; background: linear-gradient(90deg, #007D10, #4ade80); }
+        #progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 100; background: linear-gradient(90deg, #b6f23c, #6fd01a); }
 
-        /* Background layers */
+        /* Background */
         .bg-grid {
             position: fixed; inset: 0; z-index: -2; pointer-events: none;
             background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px);
             background-size: 56px 56px;
-            mask-image: radial-gradient(ellipse at 50% 20%, #000 20%, transparent 75%);
-            -webkit-mask-image: radial-gradient(ellipse at 50% 20%, #000 20%, transparent 75%);
-            opacity: .55;
-            transform: translateZ(0);
+            mask-image: radial-gradient(ellipse at 50% 15%, #000 15%, transparent 72%);
+            -webkit-mask-image: radial-gradient(ellipse at 50% 15%, #000 15%, transparent 72%);
+            opacity: .5; transform: translateZ(0);
         }
         .blob { position: fixed; z-index: -1; border-radius: 9999px; pointer-events: none; transform: translateZ(0); }
-        .blob.one { width: 720px; height: 720px; top: -320px; left: -300px; background: radial-gradient(circle, rgba(0,125,16,.6) 0%, rgba(0,125,16,0) 65%); }
-        .blob.two { width: 640px; height: 640px; top: -60px; right: -320px; background: radial-gradient(circle, rgba(0,160,30,.38) 0%, rgba(0,160,30,0) 65%); }
-        .blob.three { width: 600px; height: 600px; bottom: -300px; left: 25%; background: radial-gradient(circle, rgba(0,125,16,.32) 0%, rgba(0,125,16,0) 65%); }
-        html:not(.dark) .blob { opacity: .3; }
+        .blob.one { width: 680px; height: 680px; top: -340px; left: -280px; background: radial-gradient(circle, rgba(182,242,60,.16) 0%, rgba(182,242,60,0) 65%); }
+        .blob.two { width: 620px; height: 620px; top: 40px; right: -340px; background: radial-gradient(circle, rgba(60,200,80,.12) 0%, rgba(60,200,80,0) 65%); }
+        .blob.three { width: 560px; height: 560px; bottom: -300px; left: 25%; background: radial-gradient(circle, rgba(182,242,60,.1) 0%, rgba(182,242,60,0) 65%); }
+        html:not(.dark) .blob { opacity: .6; }
 
-        /* Components */
+        /* Cards */
         .card {
             background: var(--card);
             border: 1px solid var(--border);
             border-radius: 22px;
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
             box-shadow: var(--shadow);
-        }
-        @media (max-width: 767px) {
-            .card { backdrop-filter: none; -webkit-backdrop-filter: none; }
-            .dark .card { background: rgba(255, 255, 255, 0.05); }
-            html:not(.dark) .card { background: rgba(255, 255, 255, 0.94); }
         }
         .card-hover { transition: transform .3s, border-color .3s, box-shadow .3s; }
         @media (hover: hover) {
-            .card-hover:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 18px 50px -18px var(--glow); }
+            .card-hover:hover { transform: translateY(-4px); border-color: rgba(182,242,60,.55); box-shadow: 0 18px 50px -22px var(--glow); }
         }
         .gradient-text {
-            background: linear-gradient(120deg, var(--g1), var(--g2));
+            background: linear-gradient(120deg, #c6f75f, #8fdc1f);
             -webkit-background-clip: text; background-clip: text;
             -webkit-text-fill-color: transparent; color: transparent;
         }
+        html:not(.dark) .gradient-text { background: linear-gradient(120deg, #4d8a00, #2f6a00); -webkit-background-clip: text; background-clip: text; }
+
+        /* Buttons */
         .btn-primary {
-            background: var(--btn); color: #fff; font-weight: 600;
-            border-radius: 14px; padding: .8rem 1.4rem;
-            display: inline-flex; align-items: center; gap: .6rem;
-            box-shadow: 0 12px 30px -10px var(--glow);
-            transition: transform .25s, box-shadow .25s;
+            background: var(--btn); color: var(--btn-ink); font-weight: 700;
+            border-radius: 14px; padding: .85rem 1.4rem;
+            display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+            box-shadow: 0 12px 30px -12px var(--glow);
+            transition: transform .25s, box-shadow .25s, filter .25s;
         }
         .btn-ghost {
             border: 1px solid var(--border); background: var(--card); color: var(--text); font-weight: 600;
-            border-radius: 14px; padding: .8rem 1.4rem;
-            display: inline-flex; align-items: center; gap: .6rem;
+            border-radius: 14px; padding: .85rem 1.4rem;
+            display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
             transition: transform .25s, border-color .25s;
         }
         @media (hover: hover) {
-            .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 18px 36px -10px var(--glow); }
-            .btn-ghost:hover { transform: translateY(-2px); border-color: var(--accent); }
+            .btn-primary:hover { transform: translateY(-2px); filter: brightness(1.05); box-shadow: 0 18px 36px -12px var(--glow); }
+            .btn-ghost:hover { transform: translateY(-2px); border-color: var(--lime); }
         }
+
+        /* Chips */
         .chip {
             display: inline-flex; align-items: center; gap: .4rem;
-            padding: .35rem .8rem; border-radius: 999px;
+            padding: .3rem .75rem; border-radius: 999px;
             background: var(--chip); border: 1px solid var(--border);
-            font-size: .78rem; font-weight: 500;
+            font-family: 'JetBrains Mono', monospace; font-size: .72rem; font-weight: 500;
         }
+        .pill {
+            display: inline-flex; align-items: center; gap: .55rem;
+            padding: .45rem .9rem; border-radius: 999px;
+            border: 1px solid rgba(182,242,60,.35); background: rgba(182,242,60,.07);
+            font-family: 'JetBrains Mono', monospace; font-size: .68rem; font-weight: 600;
+            letter-spacing: .12em; text-transform: uppercase; color: var(--text);
+        }
+        .pill .dot-live { width: 7px; height: 7px; border-radius: 99px; background: #b6f23c; box-shadow: 0 0 10px #b6f23c; }
+
         .icon-box {
             width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center;
             background: var(--chip); color: var(--accent); font-size: 1.1rem; flex-shrink: 0;
+            border: 1px solid var(--border);
         }
         .section-label {
-            font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 600; color: var(--accent);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 600; color: var(--accent);
         }
-        .nav-link { position: relative; padding: .4rem .2rem; font-size: .9rem; font-weight: 500; color: var(--muted); transition: color .2s; }
+        .h2 { font-family: 'Inter', sans-serif; font-weight: 800; letter-spacing: -0.045em; line-height: 1.02; }
+        .num { font-family: 'JetBrains Mono', monospace; font-size: .7rem; color: var(--muted); letter-spacing: .1em; }
+
+        .nav-link { position: relative; padding: .4rem .2rem; font-size: .88rem; font-weight: 500; color: var(--muted); transition: color .2s; }
         .nav-link:hover, .nav-link.active { color: var(--text); }
         .nav-link.active::after {
-            content: ''; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; border-radius: 2px;
-            background: linear-gradient(120deg, var(--g1), var(--g2));
+            content: ''; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; border-radius: 2px; background: var(--lime);
         }
         .field {
-            width: 100%; padding: .75rem 1rem; border-radius: 12px; font-size: .9rem;
+            width: 100%; padding: .8rem 1rem; border-radius: 12px; font-size: .9rem;
             background: var(--chip); border: 1px solid var(--border); color: var(--text);
             transition: border-color .2s, box-shadow .2s;
         }
         .field::placeholder { color: var(--muted); opacity: .7; }
-        .field:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(0, 160, 30, .28); }
+        .field:focus { outline: none; border-color: var(--lime); box-shadow: 0 0 0 3px rgba(182, 242, 60, .2); }
 
-        /* ============ Social icons ============ */
+        /* Social icons */
         .social-row { display: flex; flex-wrap: wrap; gap: .6rem; }
         .social-btn {
-            --brand: var(--accent);
-            width: 46px; height: 46px; border-radius: 9999px; display: grid; place-items: center;
-            font-size: 1.15rem; color: var(--text);
+            --brand: var(--lime);
+            width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center;
+            font-size: 1.1rem; color: var(--text);
             background: var(--card); border: 1px solid var(--border);
             transition: transform .25s, background .25s, color .25s, border-color .25s, box-shadow .25s;
         }
@@ -163,28 +173,14 @@
         .social-btn.gh { --brand: #8b949e; }
         .social-btn.in { --brand: #0A66C2; }
         .social-btn.tt { --brand: #fe2c55; }
-        .social-btn.ig { --brand: #E4405F; }
-        .social-btn.tg { --brand: #229ED9; }
-        .social-btn.ml { --brand: #00a516; }
+        .social-btn.ml { --brand: #b6f23c; }
         @media (hover: hover) {
-            .social-btn:hover { transform: translateY(-3px) scale(1.06); background: var(--brand); border-color: var(--brand); color: #fff; box-shadow: 0 12px 26px -10px var(--brand); }
+            .social-btn:hover { transform: translateY(-3px); background: var(--brand); border-color: var(--brand); color: #fff; box-shadow: 0 12px 26px -10px var(--brand); }
+            .social-btn.ml:hover { color: #0a1203; }
         }
-        .social-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+        .social-btn:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
 
-        .social-card {
-            --brand: var(--accent);
-            display: flex; align-items: center; justify-content: center; gap: .6rem;
-            padding: 1rem; font-size: .88rem; font-weight: 600;
-        }
-        .social-card i { font-size: 1.35rem; color: var(--brand); transition: transform .25s; }
-        .social-card.wa { --brand: #25D366; }
-        .social-card.fb { --brand: #1877F2; }
-        .social-card.tt { --brand: #fe2c55; }
-        .social-card.gh { --brand: var(--text); }
-        .social-card.in { --brand: #0A66C2; }
-        @media (hover: hover) { .social-card:hover i { transform: scale(1.18); } .social-card:hover { border-color: var(--brand); } }
-
-        /* Floating WhatsApp button */
+        /* Floating WhatsApp */
         .wa-float {
             position: fixed; right: 18px; bottom: 18px; z-index: 60;
             width: 58px; height: 58px; border-radius: 9999px; display: grid; place-items: center;
@@ -192,78 +188,76 @@
             box-shadow: 0 14px 30px -8px rgba(37, 211, 102, .7);
             transition: transform .25s;
         }
-        .wa-float::after {
-            content: ''; position: absolute; inset: 0; border-radius: 9999px; border: 2px solid #25D366;
-            animation: ping 2.2s cubic-bezier(0,0,.2,1) infinite;
-        }
+        .wa-float::after { content: ''; position: absolute; inset: 0; border-radius: 9999px; border: 2px solid #25D366; animation: ping 2.2s cubic-bezier(0,0,.2,1) infinite; }
         @keyframes ping { 0% { transform: scale(1); opacity: .8; } 80%, 100% { transform: scale(1.7); opacity: 0; } }
         @media (hover: hover) { .wa-float:hover { transform: scale(1.08); } }
 
-        /* Avatar: only the ring spins */
-        .avatar-ring {
-            position: relative; isolation: isolate; overflow: hidden;
-            padding: 5px; border-radius: 9999px;
-        }
+        /* Avatar */
+        .avatar-ring { position: relative; isolation: isolate; overflow: hidden; padding: 4px; border-radius: 9999px; }
         .avatar-ring::before {
             content: ''; position: absolute; inset: -50%; z-index: -1;
-            background: conic-gradient(from 180deg, #007D10, #86efac, #02060E, #00a516, #007D10);
-            animation: spin 10s linear infinite;
-            will-change: transform;
+            background: conic-gradient(from 180deg, #b6f23c, #050806, #6fd01a, #050806, #b6f23c);
+            animation: spin 10s linear infinite; will-change: transform;
         }
         .avatar-inner { background: var(--bg); border-radius: 9999px; padding: 6px; }
         @keyframes spin { to { transform: rotate(360deg); } }
 
-        /* Floating code card */
-        .float { animation: float 6s ease-in-out infinite; will-change: transform; }
-        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-        .term-card { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: rgba(2, 6, 14, 0.9); border-color: rgba(0, 160, 30, .35); }
-        html:not(.dark) .term-card { background: rgba(255, 255, 255, 0.96); }
+        /* Quick-contact terminal card */
+        .term-card { background: linear-gradient(160deg, rgba(182,242,60,.07), rgba(255,255,255,.015)); border-color: rgba(182,242,60,.25); }
+        html:not(.dark) .term-card { background: linear-gradient(160deg, rgba(182,242,60,.25), rgba(255,255,255,.85)); }
+        .qc-row { display: flex; align-items: center; gap: .8rem; padding: .7rem .8rem; border-radius: 14px; border: 1px solid var(--border); background: var(--chip); transition: border-color .2s, transform .2s; }
+        a.qc-row:hover { border-color: var(--lime); transform: translateX(3px); }
+        .qc-row .k { font-family: 'JetBrains Mono', monospace; font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+        .qc-row .v { font-size: .88rem; font-weight: 600; word-break: break-all; }
+        .qc-row i.l { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: rgba(182,242,60,.12); color: var(--accent); flex-shrink: 0; }
 
-        .term { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .78rem; line-height: 1.65; color: #e9f5ec; }
-        .term .k { color: #4ade80; } .term .f { color: #5eead4; } .term .s { color: #bef264; } .term .c { color: #94a3b8; }
-        html:not(.dark) .term { color: #04130a; }
-        html:not(.dark) .term .k { color: #007D10; } html:not(.dark) .term .f { color: #0f766e; } html:not(.dark) .term .s { color: #4d7c0f; } html:not(.dark) .term .c { color: #64748b; }
-
-        .typed-wrap { min-height: 3.5rem; }
-        @media (min-width: 640px) { .typed-wrap { min-height: 2.5rem; } }
-
-        .caret { display: inline-block; width: 3px; height: 1.1em; margin-left: 4px; vertical-align: -0.15em; background: var(--accent); animation: blink 1s steps(1) infinite; }
+        .typed-wrap { min-height: 3.2rem; }
+        @media (min-width: 640px) { .typed-wrap { min-height: 2.4rem; } }
+        .caret { display: inline-block; width: 3px; height: 1.1em; margin-left: 4px; vertical-align: -0.15em; background: var(--lime); animation: blink 1s steps(1) infinite; }
         @keyframes blink { 50% { opacity: 0; } }
 
-        /* Reveal on scroll */
+        /* Ticker */
+        .ticker { overflow: hidden; border-block: 1px solid var(--border); padding: .9rem 0; }
+        .ticker-track { display: flex; gap: 2.5rem; width: max-content; animation: marq 32s linear infinite; font-family: 'JetBrains Mono', monospace; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+        .ticker-track span::before { content: '●'; color: var(--lime); margin-right: 2.5rem; font-size: .5rem; vertical-align: middle; }
+        @keyframes marq { to { transform: translateX(-50%); } }
+
+        /* Reveal */
         .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; will-change: opacity, transform; }
         .reveal.show { opacity: 1; transform: none; will-change: auto; }
         @media (prefers-reduced-motion: reduce) {
             .reveal { opacity: 1; transform: none; transition: none; }
-            .avatar-ring::before, .float, .caret, .wa-float::after { animation: none; }
+            .avatar-ring::before, .caret, .wa-float::after, .ticker-track { animation: none; }
         }
 
         /* Timeline */
         .timeline { position: relative; }
-        .timeline::before {
-            content: ''; position: absolute; left: 11px; top: 8px; bottom: 8px; width: 2px;
-            background: linear-gradient(var(--g1), var(--g2), transparent);
-        }
-        .dot {
-            position: absolute; left: 0; top: 6px; width: 24px; height: 24px; border-radius: 9999px;
-            background: var(--bg); border: 2px solid var(--accent);
-            display: grid; place-items: center;
-        }
-        .dot::after { content: ''; width: 8px; height: 8px; border-radius: 9999px; background: var(--accent); }
+        .timeline::before { content: ''; position: absolute; left: 11px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--lime), rgba(182,242,60,.1), transparent); }
+        .dot { position: absolute; left: 0; top: 6px; width: 24px; height: 24px; border-radius: 9999px; background: var(--bg); border: 2px solid var(--lime); display: grid; place-items: center; }
+        .dot::after { content: ''; width: 8px; height: 8px; border-radius: 9999px; background: var(--lime); }
 
         /* Navbar */
-        #siteNav { background: rgba(2, 6, 14, 0.96); backdrop-filter: none; -webkit-backdrop-filter: none; border-color: rgba(0, 160, 30, .22); }
-        html:not(.dark) #siteNav { background: rgba(255, 255, 255, 0.98); }
+        #siteNav { background: rgba(5, 8, 6, 0.94); border-color: rgba(182,242,60,.18); }
+        html:not(.dark) #siteNav { background: rgba(255, 255, 255, 0.96); }
         #mobileMenu { max-height: calc(100vh - 110px); overflow-y: auto; }
         #siteNav .btn-primary { white-space: nowrap; }
 
+        /* Projects */
+        .project-card { padding: 1.6rem; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+        .project-card::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, #b6f23c, transparent); }
+        .project-list li { display: flex; gap: .6rem; font-size: .86rem; line-height: 1.55; color: var(--muted); }
+        .project-list li::before { content: '→'; color: var(--accent); font-family: 'JetBrains Mono', monospace; }
+
         /* Courses */
         .course-card { padding: 1.5rem; display: flex; flex-direction: column; position: relative; overflow: hidden; }
-        .course-card::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(120deg, var(--g1), var(--g2)); opacity: .9; }
-        .course-icon { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; font-size: 1.35rem; color: #fff; background: var(--btn); box-shadow: 0 10px 24px -10px var(--glow); }
+        .course-card::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, #b6f23c, transparent); }
+        .course-icon { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; font-size: 1.35rem; color: var(--btn-ink); background: var(--btn); box-shadow: 0 10px 24px -10px var(--glow); }
         .course-intro { font-size: .9rem; line-height: 1.7; color: var(--muted); }
         .btn-wa-sm { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .9rem; border-radius: 999px; font-size: .78rem; font-weight: 600; color: #25D366; background: rgba(37, 211, 102, .12); border: 1px solid rgba(37, 211, 102, .4); transition: background .2s, color .2s; }
         @media (hover: hover) { .btn-wa-sm:hover { background: #25D366; color: #fff; } }
+
+        .copy-btn { font-family: 'JetBrains Mono', monospace; font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; padding: .35rem .6rem; border-radius: 8px; border: 1px solid var(--border); color: var(--muted); background: transparent; transition: color .2s, border-color .2s; margin-left: auto; flex-shrink: 0; }
+        .copy-btn:hover { color: var(--accent); border-color: var(--lime); }
     </style>
 </head>
 <body>
@@ -278,13 +272,14 @@
     <header class="fixed top-3 left-0 w-full z-50 px-3">
         <nav id="siteNav" class="card max-w-6xl mx-auto px-4 sm:px-6" style="border-radius: 18px;">
             <div class="flex justify-between items-center h-16">
-                <a href="#hero" class="flex items-center gap-2.5 font-display font-bold text-lg">
-                    <span class="w-9 h-9 rounded-xl flex items-center justify-center text-white text-sm font-bold" style="background: var(--btn);">AM</span>
-                    <span>Ahmed<span class="gradient-text">Muse</span></span>
+                <a href="#hero" class="flex items-center gap-2.5 font-display text-lg">
+                    <span class="w-9 h-9 rounded-xl flex items-center justify-center text-sm mono font-semibold" style="background: var(--btn); color: var(--btn-ink);">AM</span>
+                    <span>ahmed<span class="lime">muse</span></span>
                 </a>
 
-                <div class="hidden md:flex items-center gap-7">
+                <div class="hidden md:flex items-center gap-6">
                     <a href="#about" class="nav-link">About</a>
+                    <a href="#projects" class="nav-link">Projects</a>
                     <a href="#experience" class="nav-link">Experience</a>
                     <a href="#skills" class="nav-link">Skills</a>
                     <a href="#certifications" class="nav-link">Certifications</a>
@@ -305,6 +300,7 @@
             </div>
             <div id="mobileMenu" class="hidden md:hidden pb-4 pt-1 space-y-1" style="border-top: 1px solid var(--border);">
                 <a href="#about" class="block py-2.5 font-medium">About</a>
+                <a href="#projects" class="block py-2.5 font-medium">Projects</a>
                 <a href="#experience" class="block py-2.5 font-medium">Experience</a>
                 <a href="#skills" class="block py-2.5 font-medium">Skills</a>
                 <a href="#certifications" class="block py-2.5 font-medium">Certifications</a>
@@ -312,10 +308,11 @@
                 <a href="#contact" class="block py-2.5 font-medium">Contact</a>
                 <div class="social-row pt-3">
                     <a href="https://wa.me/252616186333" target="_blank" rel="noopener" class="social-btn wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-                    <a href="https://www.facebook.com/share/18mFMtkWwA/" target="_blank" rel="noopener" class="social-btn fb" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="https://www.tiktok.com/@ahmedmuse.dev" target="_blank" rel="noopener" class="social-btn tt" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="mailto:ahmedmuse.am97@gmail.com" class="social-btn ml" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
                     <a href="https://github.com/ahmedmuse-dev" target="_blank" rel="noopener" class="social-btn gh" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/axmedmuuse" target="_blank" rel="noopener" class="social-btn in" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.tiktok.com/@ahmedmuse.dev" target="_blank" rel="noopener" class="social-btn tt" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.facebook.com/share/18mFMtkWwA/" target="_blank" rel="noopener" class="social-btn fb" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                 </div>
             </div>
         </nav>
@@ -326,78 +323,180 @@
 
     <main>
     <!-- Hero -->
-    <section id="hero" class="pt-36 pb-8 md:pt-44 md:pb-12">
+    <section id="hero" class="pt-32 pb-8 md:pt-40 md:pb-12">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="grid md:grid-cols-5 gap-12 items-center">
+            <div class="grid md:grid-cols-5 gap-10 items-center">
 
                 <div class="md:col-span-3 space-y-6 text-center md:text-left reveal">
-                    <span class="chip"><span class="w-2 h-2 rounded-full bg-emerald-400"></span> Open to Python, IT &amp; Internship Opportunities</span>
+                    <span class="pill"><span class="dot-live"></span> Available for work · Mogadishu</span>
 
-                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight">
-                        Hi, I'm <span class="gradient-text">Ahmed Muse</span>
+                    <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl leading-[0.98]">
+                        Hi, I'm<br>Ahmed <span class="lime">Muse.</span>
                     </h1>
 
-                    <p class="typed-wrap font-display text-xl sm:text-2xl font-medium">
-                        <span id="typed" class="accent"></span><span class="caret"></span>
+                    <p class="typed-wrap font-display text-xl sm:text-2xl" style="letter-spacing: -0.03em;">
+                        <span id="typed" class="lime"></span><span class="caret"></span>
                     </p>
 
                     <p class="muted text-base sm:text-lg leading-relaxed max-w-xl mx-auto md:mx-0">
-                        B.Sc. in Computer Applications specializing in <strong style="color: var(--text);">Python Backend</strong>, <strong style="color: var(--text);">Data Analysis</strong> and <strong style="color: var(--text);">Full-Stack Development</strong>. I build dependable APIs and help others learn to code.
+                        I build dependable <strong style="color: var(--text);">Python &amp; FastAPI</strong> software, keep computers and teams running as an <strong style="color: var(--text);">IT support specialist</strong>, and teach others to code as a <strong style="color: var(--text);">mentor</strong>.
                     </p>
 
-                    <div class="flex flex-wrap justify-center md:justify-start gap-3 pt-1">
-                        <a href="#contact" class="btn-primary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+                    <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                        <a href="https://wa.me/252616186333?text=Salaan%20Ahmed" target="_blank" rel="noopener" class="btn-primary"><i class="fa-brands fa-whatsapp"></i> WhatsApp Me</a>
+                        <a href="mailto:ahmedmuse.am97@gmail.com" class="btn-ghost"><i class="fa-solid fa-envelope"></i> Send Email</a>
+                        <a href="#projects" class="btn-ghost"><i class="fa-solid fa-layer-group"></i> See Projects</a>
                     </div>
 
-                    <!-- Social icons (edit the links here) -->
                     <div class="social-row justify-center md:justify-start pt-1">
                         <a href="https://wa.me/252616186333" target="_blank" rel="noopener" class="social-btn wa" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-                        <a href="https://www.facebook.com/share/18mFMtkWwA/" target="_blank" rel="noopener" class="social-btn fb" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a href="https://www.tiktok.com/@ahmedmuse.dev" target="_blank" rel="noopener" class="social-btn tt" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
                         <a href="https://github.com/ahmedmuse-dev" target="_blank" rel="noopener" class="social-btn gh" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
                         <a href="https://www.linkedin.com/in/axmedmuuse" target="_blank" rel="noopener" class="social-btn in" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.tiktok.com/@ahmedmuse.dev" target="_blank" rel="noopener" class="social-btn tt" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.facebook.com/share/18mFMtkWwA/" target="_blank" rel="noopener" class="social-btn fb" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                         <a href="mailto:ahmedmuse.am97@gmail.com" class="social-btn ml" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
                     </div>
-
                 </div>
 
-                <!-- Avatar + code card -->
+                <!-- Avatar + quick contact -->
                 <div class="md:col-span-2 flex flex-col items-center gap-6 reveal">
                     <div class="relative">
-                        <div class="avatar-ring w-52 h-52 sm:w-64 sm:h-64">
+                        <div class="avatar-ring w-40 h-40 sm:w-52 sm:h-52">
                             <div class="avatar-inner w-full h-full">
                                 <div class="w-full h-full rounded-full overflow-hidden relative">
                                     <!-- Put your photo next to this file and name it profile.jpg -->
                                     <img src="profile.jpg" alt="Ahmed Muse Farah" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                                    <div class="w-full h-full items-center justify-center font-display text-6xl font-bold text-white" style="display: none; background: var(--btn);">AM</div>
+                                    <div class="w-full h-full items-center justify-center font-display text-5xl" style="display: none; background: var(--btn); color: var(--btn-ink);">AM</div>
                                 </div>
                             </div>
                         </div>
-                        <span class="absolute bottom-4 right-4 w-6 h-6 rounded-full bg-emerald-400" style="border: 4px solid var(--bg);" title="Available"></span>
+                        <span class="absolute bottom-3 right-3 w-6 h-6 rounded-full" style="background: #b6f23c; border: 4px solid var(--bg);" title="Available"></span>
                     </div>
 
-                    <div class="card term-card float w-full max-w-xs p-4 term" aria-hidden="true">
-                        <div class="flex gap-1.5 mb-3">
-                            <span class="w-2.5 h-2.5 rounded-full bg-red-400"></span>
-                            <span class="w-2.5 h-2.5 rounded-full bg-yellow-400"></span>
-                            <span class="w-2.5 h-2.5 rounded-full bg-green-400"></span>
+                    <div class="card term-card w-full max-w-sm p-4">
+                        <div class="flex items-center justify-between mb-3 px-1">
+                            <span class="mono text-[.65rem] tracking-[.2em] uppercase muted">Quick Contact</span>
+                            <span class="mono text-[.62rem] tracking-[.16em] uppercase lime flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full" style="background:#b6f23c"></span>Online</span>
                         </div>
-<pre style="margin:0; white-space: pre-wrap;"><span class="k">from</span> fastapi <span class="k">import</span> FastAPI
-app = <span class="f">FastAPI</span>()
-
-<span class="f">@app.get</span>(<span class="s">"/hello"</span>)
-<span class="k">def</span> <span class="f">hello</span>():
-    <span class="k">return</span> {<span class="s">"name"</span>: <span class="s">"Ahmed"</span>}</pre>
+                        <div class="space-y-2">
+                            <a href="https://wa.me/252616186333?text=Salaan%20Ahmed" target="_blank" rel="noopener" class="qc-row">
+                                <i class="l fa-brands fa-whatsapp"></i>
+                                <div class="min-w-0"><div class="k">WhatsApp</div><div class="v">+252 616 186 333</div></div>
+                            </a>
+                            <a href="mailto:ahmedmuse.am97@gmail.com" class="qc-row">
+                                <i class="l fa-solid fa-envelope"></i>
+                                <div class="min-w-0"><div class="k">Email</div><div class="v">ahmedmuse.am97@gmail.com</div></div>
+                            </a>
+                            <a href="tel:+252616186333" class="qc-row">
+                                <i class="l fa-solid fa-phone"></i>
+                                <div class="min-w-0"><div class="k">Call</div><div class="v">+252 616 186 333</div></div>
+                            </a>
+                            <div class="qc-row">
+                                <i class="l fa-solid fa-location-dot"></i>
+                                <div class="min-w-0"><div class="k">Location</div><div class="v">Mogadishu, Somalia</div></div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
 
             <!-- Stats -->
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-6 reveal">
-                <div class="card card-hover p-5 text-center"><div class="font-display text-3xl font-bold gradient-text">4+</div><div class="muted text-sm mt-1">Years in Tech &amp; Education</div></div>
-                <div class="card card-hover p-5 text-center"><div class="font-display text-3xl font-bold gradient-text">100+</div><div class="muted text-sm mt-1">Students Mentored</div></div>
-                <div class="card card-hover p-5 text-center"><div class="font-display text-3xl font-bold gradient-text">B.Sc.</div><div class="muted text-sm mt-1">Computer Applications</div></div>
-                <div class="card card-hover p-5 text-center"><div class="font-display text-3xl font-bold gradient-text">2</div><div class="muted text-sm mt-1">Coursera Certifications</div></div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-10 reveal">
+                <div class="card card-hover p-5"><div class="font-display text-3xl lime">4+</div><div class="muted text-sm mt-1">Years in Tech &amp; Education</div></div>
+                <div class="card card-hover p-5"><div class="font-display text-3xl lime">100+</div><div class="muted text-sm mt-1">Students Mentored</div></div>
+                <div class="card card-hover p-5"><div class="font-display text-3xl lime">B.Sc.</div><div class="muted text-sm mt-1">Computer Applications</div></div>
+                <div class="card card-hover p-5"><div class="font-display text-3xl lime">2</div><div class="muted text-sm mt-1">Coursera Certifications</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <span>Software Engineer</span><span>IT Support Specialist</span><span>Mentor</span><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>BaraxBot</span>
+            <span>Software Engineer</span><span>IT Support Specialist</span><span>Mentor</span><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>BaraxBot</span>
+        </div>
+    </div>
+
+    <!-- What I do -->
+    <section id="services" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="mb-12 reveal">
+                <div class="section-label">What I do</div>
+                <h2 class="h2 text-4xl sm:text-5xl mt-3">Three roles.<br><span class="lime">One person to call.</span></h2>
+                <p class="muted mt-4 max-w-xl">Pick what you need, then message me on WhatsApp.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-5">
+                <div class="card card-hover p-7 flex flex-col reveal">
+                    <div class="flex justify-between items-start mb-6"><div class="icon-box"><i class="fa-solid fa-code"></i></div><span class="num">01</span></div>
+                    <h3 class="font-display text-2xl" style="letter-spacing:-.03em;">Software Engineer</h3>
+                    <p class="muted text-sm leading-relaxed mt-3 flex-1">Python backends with FastAPI and PostgreSQL, bots, dashboards and full-stack web apps.</p>
+                    <a href="https://wa.me/252616186333?text=Salaan%20Ahmed%2C%20waxaan%20u%20baahanahay%20software%20project" target="_blank" rel="noopener" class="btn-wa-sm self-start mt-5"><i class="fa-brands fa-whatsapp"></i> Start a project</a>
+                </div>
+                <div class="card card-hover p-7 flex flex-col reveal">
+                    <div class="flex justify-between items-start mb-6"><div class="icon-box"><i class="fa-solid fa-headset"></i></div><span class="num">02</span></div>
+                    <h3 class="font-display text-2xl" style="letter-spacing:-.03em;">IT Support Specialist</h3>
+                    <p class="muted text-sm leading-relaxed mt-3 flex-1">Troubleshooting computers, Windows and Office setup, and helping teams get back to work fast.</p>
+                    <a href="https://wa.me/252616186333?text=Salaan%20Ahmed%2C%20waxaan%20u%20baahanahay%20IT%20support" target="_blank" rel="noopener" class="btn-wa-sm self-start mt-5"><i class="fa-brands fa-whatsapp"></i> Get IT help</a>
+                </div>
+                <div class="card card-hover p-7 flex flex-col reveal">
+                    <div class="flex justify-between items-start mb-6"><div class="icon-box"><i class="fa-solid fa-chalkboard-user"></i></div><span class="num">03</span></div>
+                    <h3 class="font-display text-2xl" style="letter-spacing:-.03em;">Mentor</h3>
+                    <p class="muted text-sm leading-relaxed mt-3 flex-1">Code reviews, debugging and practical courses in Python, FastAPI, Excel and computer skills.</p>
+                    <a href="#courses" class="btn-wa-sm self-start mt-5" style="color: var(--accent); background: var(--chip); border-color: rgba(182,242,60,.4);"><i class="fa-solid fa-graduation-cap"></i> View courses</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="mb-12 reveal">
+                <div class="section-label">Projects</div>
+                <h2 class="h2 text-4xl sm:text-5xl mt-3">Things I've built.<br><span class="lime">Shipped, not sketched.</span></h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <article class="card card-hover project-card reveal">
+                    <div class="flex justify-between items-start mb-5">
+                        <div class="icon-box"><i class="fa-solid fa-ship"></i></div>
+                        <span class="chip">Freelance · 2026</span>
+                    </div>
+                    <h3 class="font-display text-2xl" style="letter-spacing:-.03em;">Shipping Management System</h3>
+                    <p class="muted text-sm leading-relaxed mt-3">A full-featured system for vessel scheduling, cargo tracking and port operations.</p>
+                    <ul class="project-list mt-4 space-y-2 flex-1">
+                        <li>REST API built with FastAPI and PostgreSQL</li>
+                        <li>Vessel scheduling and cargo tracking</li>
+                        <li>Containerised with Docker</li>
+                    </ul>
+                    <div class="mt-5 flex flex-wrap gap-2">
+                        <span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Python</span><span class="chip">Docker</span>
+                    </div>
+                </article>
+
+                <article class="card card-hover project-card reveal">
+                    <div class="flex justify-between items-start mb-5">
+                        <div class="icon-box"><i class="fa-solid fa-robot"></i></div>
+                        <span class="chip">Personal · 2025 – Present</span>
+                    </div>
+                    <h3 class="font-display text-2xl" style="letter-spacing:-.03em;">BaraxBot</h3>
+                    <p class="muted text-sm leading-relaxed mt-3">A crypto futures scanner and signal bot that watches Binance USDT-M markets and sends clean trade alerts to Telegram.</p>
+                    <ul class="project-list mt-4 space-y-2 flex-1">
+                        <li>Multi-timeframe strategy: trend, pullback, volume and order-book checks</li>
+                        <li>Telegram alerts plus a web Mini App dashboard</li>
+                        <li>Optional auto-trade executor with risk limits, approval-based users and admin controls</li>
+                        <li>Deployed on Render</li>
+                    </ul>
+                    <div class="mt-5 flex flex-wrap gap-2">
+                        <span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">Telegram Bot</span><span class="chip">Binance API</span><span class="chip">Render</span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="mt-8 text-center reveal">
+                <a href="https://github.com/ahmedmuse-dev" target="_blank" rel="noopener" class="btn-ghost"><i class="fa-brands fa-github"></i> More on GitHub</a>
             </div>
         </div>
     </section>
@@ -405,34 +504,34 @@ app = <span class="f">FastAPI</span>()
     <!-- About -->
     <section id="about" class="py-20">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center mb-12 reveal">
+            <div class="mb-12 reveal">
                 <div class="section-label">About</div>
-                <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Profile Overview</h2>
+                <h2 class="h2 text-4xl sm:text-5xl mt-3">Profile<br><span class="lime">overview.</span></h2>
             </div>
 
             <div class="grid md:grid-cols-3 gap-6">
                 <div class="card md:col-span-2 p-8 space-y-4 reveal">
                     <div class="icon-box"><i class="fa-solid fa-user-gear"></i></div>
-                    <h3 class="font-display text-xl font-bold">Professional Profile</h3>
+                    <h3 class="font-display text-xl" style="letter-spacing:-.03em;">Professional Profile</h3>
                     <p class="muted leading-relaxed">
-                        BCA graduate specializing in Python Backend, Data Analysis, and Full-Stack Development. Experienced ICT instructor and online mentor, guiding students through real-world projects and coding challenges. Committed to building dependable software solutions and empowering others through tech education.
+                        BCA graduate working as a software engineer, IT support specialist and mentor. I specialize in Python backend, data analysis and full-stack development, and I have taught ICT and guided students through real-world projects and coding challenges. I care about building dependable software and helping others learn through tech education.
                     </p>
                     <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Pandas</span><span class="chip">Mentoring</span>
+                        <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Pandas</span><span class="chip">IT Support</span><span class="chip">Mentoring</span>
                     </div>
                 </div>
 
                 <div class="card p-8 space-y-6 reveal">
                     <div>
                         <div class="icon-box mb-4"><i class="fa-solid fa-language"></i></div>
-                        <h3 class="font-display text-xl font-bold mb-4">Languages</h3>
+                        <h3 class="font-display text-xl mb-4" style="letter-spacing:-.03em;">Languages</h3>
                         <div class="space-y-4">
                             <div>
-                                <div class="flex justify-between text-sm font-semibold mb-1.5"><span>Somali</span><span class="accent">Native</span></div>
+                                <div class="flex justify-between text-sm font-semibold mb-1.5"><span>Somali</span><span class="accent mono text-xs">Native</span></div>
                                 <div class="h-2 rounded-full overflow-hidden" style="background: var(--chip);"><div class="h-full w-full" style="background: var(--btn);"></div></div>
                             </div>
                             <div>
-                                <div class="flex justify-between text-sm font-semibold mb-1.5"><span>English</span><span class="accent">Professional</span></div>
+                                <div class="flex justify-between text-sm font-semibold mb-1.5"><span>English</span><span class="accent mono text-xs">Professional</span></div>
                                 <div class="h-2 rounded-full overflow-hidden" style="background: var(--chip);"><div class="h-full" style="width: 85%; background: var(--btn);"></div></div>
                             </div>
                         </div>
@@ -452,10 +551,10 @@ app = <span class="f">FastAPI</span>()
     <!-- Experience -->
     <section id="experience" class="py-20">
         <div class="max-w-4xl mx-auto px-4 sm:px-6">
-            <div class="text-center mb-14 reveal">
+            <div class="mb-12 reveal">
                 <div class="section-label">Experience</div>
-                <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Work &amp; Project Experience</h2>
-                <p class="muted mt-3">My journey across backend projects, mentoring and teaching.</p>
+                <h2 class="h2 text-4xl sm:text-5xl mt-3">Work &amp; project<br><span class="lime">experience.</span></h2>
+                <p class="muted mt-4">My journey across backend projects, mentoring and teaching.</p>
             </div>
 
             <div class="timeline space-y-8">
@@ -463,17 +562,17 @@ app = <span class="f">FastAPI</span>()
                 <div class="relative pl-12 reveal">
                     <span class="dot"></span>
                     <div class="card card-hover p-6 sm:p-7">
-                        <div class="text-xs font-bold accent mb-2">2026 – Present</div>
+                        <div class="mono text-xs font-semibold accent mb-2">2026 – Present</div>
                         <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h3 class="font-display text-xl font-bold">Python Backend Developer</h3>
-                            <span class="chip" style="color: #4ade80;">Freelance / Personal Project</span>
+                            <h3 class="font-display text-xl" style="letter-spacing:-.03em;">Software Engineer · Python Backend</h3>
+                            <span class="chip">Freelance / Personal Project</span>
                         </div>
                         <h4 class="text-sm font-semibold accent mt-1 mb-3">Shipping Management System</h4>
                         <p class="muted text-sm leading-relaxed">
                             Designed and developed a full-featured Shipping Management System using FastAPI and PostgreSQL, handling vessel scheduling, cargo tracking, and complex port operations.
                         </p>
                         <div class="mt-4 flex flex-wrap gap-2">
-                            <span class="chip font-mono">FastAPI</span><span class="chip font-mono">PostgreSQL</span><span class="chip font-mono">Python</span><span class="chip font-mono">Docker</span>
+                            <span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Python</span><span class="chip">Docker</span>
                         </div>
                     </div>
                 </div>
@@ -481,16 +580,16 @@ app = <span class="f">FastAPI</span>()
                 <div class="relative pl-12 reveal">
                     <span class="dot"></span>
                     <div class="card card-hover p-6 sm:p-7">
-                        <div class="text-xs font-bold accent mb-2">2025 – 2026</div>
+                        <div class="mono text-xs font-semibold accent mb-2">2025 – 2026</div>
                         <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h3 class="font-display text-xl font-bold">Full-Stack Mentorship Program</h3>
-                            <span class="chip" style="color: #5eead4;">dugsiiye Platform</span>
+                            <h3 class="font-display text-xl" style="letter-spacing:-.03em;">Full-Stack Mentorship Program</h3>
+                            <span class="chip">dugsiiye Platform</span>
                         </div>
                         <p class="muted text-sm leading-relaxed mt-3">
                             Assisted students enrolled in full-stack development programs with debugging, code reviews, and project troubleshooting, reinforcing core software engineering practices.
                         </p>
                         <div class="mt-4 flex flex-wrap gap-2">
-                            <span class="chip font-mono">Code Reviews</span><span class="chip font-mono">Debugging</span><span class="chip font-mono">Full-Stack Guidance</span>
+                            <span class="chip">Code Reviews</span><span class="chip">Debugging</span><span class="chip">Full-Stack Guidance</span>
                         </div>
                     </div>
                 </div>
@@ -498,16 +597,16 @@ app = <span class="f">FastAPI</span>()
                 <div class="relative pl-12 reveal">
                     <span class="dot"></span>
                     <div class="card card-hover p-6 sm:p-7">
-                        <div class="text-xs font-bold accent mb-2">2022 – 2025</div>
+                        <div class="mono text-xs font-semibold accent mb-2">2022 – 2025</div>
                         <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h3 class="font-display text-xl font-bold">ICT &amp; Instructor</h3>
-                            <span class="chip" style="color: #bef264;">Sodemy &amp; Abqaal Schools</span>
+                            <h3 class="font-display text-xl" style="letter-spacing:-.03em;">ICT &amp; Instructor</h3>
+                            <span class="chip">Sodemy &amp; Abqaal Schools</span>
                         </div>
                         <p class="muted text-sm leading-relaxed mt-3">
                             Taught high school students basic computer skills, digital literacy, and ICT fundamentals, cultivating an early interest in modern technologies.
                         </p>
                         <div class="mt-4 flex flex-wrap gap-2">
-                            <span class="chip font-mono">ICT Fundamentals</span><span class="chip font-mono">Computer Literacy</span><span class="chip font-mono">Curriculum Delivery</span>
+                            <span class="chip">ICT Fundamentals</span><span class="chip">Computer Literacy</span><span class="chip">Curriculum Delivery</span>
                         </div>
                     </div>
                 </div>
@@ -519,47 +618,54 @@ app = <span class="f">FastAPI</span>()
     <!-- Skills -->
     <section id="skills" class="py-20">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center mb-14 reveal">
+            <div class="mb-12 reveal">
                 <div class="section-label">Skills</div>
-                <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Expertise &amp; Tech Stack</h2>
-                <p class="muted mt-3">Technical capabilities grouped by area.</p>
+                <h2 class="h2 text-4xl sm:text-5xl mt-3">Expertise &amp;<br><span class="lime">tech stack.</span></h2>
+                <p class="muted mt-4">Technical capabilities grouped by area.</p>
             </div>
 
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
                 <div class="card card-hover p-6 reveal">
                     <div class="icon-box mb-4"><i class="fa-solid fa-code"></i></div>
-                    <h3 class="font-display text-lg font-bold mb-3">Programming Languages</h3>
-                    <div class="flex flex-wrap gap-2"><span class="chip">Python</span><span class="chip">JavaScript</span></div>
+                    <h3 class="font-display text-lg mb-3" style="letter-spacing:-.03em;">Programming Languages</h3>
+                    <div class="flex flex-wrap gap-2"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span></div>
                 </div>
                 <div class="card card-hover p-6 reveal">
                     <div class="icon-box mb-4"><i class="fa-solid fa-server"></i></div>
-                    <h3 class="font-display text-lg font-bold mb-3">Backend Development</h3>
-                    <div class="flex flex-wrap gap-2"><span class="chip">FastAPI</span><span class="chip">Flask</span></div>
+                    <h3 class="font-display text-lg mb-3" style="letter-spacing:-.03em;">Backend Development</h3>
+                    <div class="flex flex-wrap gap-2"><span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">Node.js</span></div>
                 </div>
                 <div class="card card-hover p-6 reveal">
                     <div class="icon-box mb-4"><i class="fa-solid fa-desktop"></i></div>
-                    <h3 class="font-display text-lg font-bold mb-3">Frontend Web</h3>
+                    <h3 class="font-display text-lg mb-3" style="letter-spacing:-.03em;">Frontend Web</h3>
                     <div class="flex flex-wrap gap-2"><span class="chip">React</span><span class="chip">Next.js</span></div>
                 </div>
                 <div class="card card-hover p-6 reveal">
                     <div class="icon-box mb-4"><i class="fa-solid fa-database"></i></div>
-                    <h3 class="font-display text-lg font-bold mb-3">Databases</h3>
+                    <h3 class="font-display text-lg mb-3" style="letter-spacing:-.03em;">Databases</h3>
                     <div class="flex flex-wrap gap-2"><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">SQL</span></div>
                 </div>
                 <div class="card card-hover p-6 reveal">
                     <div class="icon-box mb-4"><i class="fa-solid fa-chart-line"></i></div>
-                    <h3 class="font-display text-lg font-bold mb-3">Data &amp; Analytics</h3>
+                    <h3 class="font-display text-lg mb-3" style="letter-spacing:-.03em;">Data &amp; Analytics</h3>
                     <div class="flex flex-wrap gap-2"><span class="chip">Pandas</span><span class="chip">Data Analysis</span></div>
                 </div>
                 <div class="card card-hover p-6 reveal">
                     <div class="icon-box mb-4"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-                    <h3 class="font-display text-lg font-bold mb-3">Tools &amp; DevOps</h3>
-                    <div class="flex flex-wrap gap-2"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Docker</span></div>
+                    <h3 class="font-display text-lg mb-3" style="letter-spacing:-.03em;">Tools &amp; DevOps</h3>
+                    <div class="flex flex-wrap gap-2"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Docker</span><span class="chip">Render</span></div>
+                </div>
+                <div class="card card-hover p-6 reveal sm:col-span-2 lg:col-span-3">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="icon-box"><i class="fa-solid fa-headset"></i></div>
+                        <h3 class="font-display text-lg" style="letter-spacing:-.03em;">IT Support</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2"><span class="chip">Troubleshooting</span><span class="chip">Windows</span><span class="chip">Microsoft Office &amp; Excel</span><span class="chip">Digital Literacy</span><span class="chip">User Training</span></div>
                 </div>
             </div>
 
             <div class="card p-6 sm:p-8 max-w-2xl mx-auto reveal">
-                <h3 class="font-display text-center font-bold text-lg mb-4">Competency Distribution</h3>
+                <h3 class="font-display text-center text-lg mb-4" style="letter-spacing:-.03em;">Competency Distribution</h3>
                 <div class="relative w-full h-72 sm:h-80"><canvas id="skillsChart" aria-label="Radar chart of skill proficiency" role="img"></canvas></div>
             </div>
         </div>
@@ -568,26 +674,26 @@ app = <span class="f">FastAPI</span>()
     <!-- Certifications -->
     <section id="certifications" class="py-20">
         <div class="max-w-5xl mx-auto px-4 sm:px-6">
-            <div class="text-center mb-14 reveal">
+            <div class="mb-12 reveal">
                 <div class="section-label">Certifications</div>
-                <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Professional Credentials</h2>
-                <p class="muted mt-3">Specializations completed on Coursera.</p>
+                <h2 class="h2 text-4xl sm:text-5xl mt-3">Professional<br><span class="lime">credentials.</span></h2>
+                <p class="muted mt-4">Specializations completed on Coursera.</p>
             </div>
 
             <div class="grid md:grid-cols-2 gap-6">
                 <div class="card card-hover p-7 flex items-start gap-5 reveal">
                     <div class="icon-box" style="width: 56px; height: 56px; font-size: 1.4rem;"><i class="fa-solid fa-award"></i></div>
                     <div>
-                        <span class="section-label" style="font-size: .7rem;">Coursera · IBM</span>
-                        <h3 class="font-display text-lg font-bold mt-1">IBM Data Science Professional Certificate</h3>
+                        <span class="section-label" style="font-size: .62rem;">Coursera · IBM</span>
+                        <h3 class="font-display text-lg mt-1" style="letter-spacing:-.03em;">IBM Data Science Professional Certificate</h3>
                         <p class="muted text-sm mt-2 leading-relaxed">Python data tools, data analysis, visualization and foundational machine learning techniques.</p>
                     </div>
                 </div>
                 <div class="card card-hover p-7 flex items-start gap-5 reveal">
                     <div class="icon-box" style="width: 56px; height: 56px; font-size: 1.4rem;"><i class="fa-solid fa-certificate"></i></div>
                     <div>
-                        <span class="section-label" style="font-size: .7rem;">Coursera · Packt</span>
-                        <h3 class="font-display text-lg font-bold mt-1">Ultimate Guide to FastAPI and Backend Development</h3>
+                        <span class="section-label" style="font-size: .62rem;">Coursera · Packt</span>
+                        <h3 class="font-display text-lg mt-1" style="letter-spacing:-.03em;">Ultimate Guide to FastAPI and Backend Development</h3>
                         <p class="muted text-sm mt-2 leading-relaxed">Modern Python APIs, asynchronous backend architecture, data validation and deployment.</p>
                     </div>
                 </div>
@@ -595,13 +701,13 @@ app = <span class="f">FastAPI</span>()
         </div>
     </section>
 
-    <!-- Courses -->
+    <!-- Courses (separate view, shown when the Courses link is clicked) -->
     <section id="courses" class="py-20 hidden">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center mb-10 reveal">
+            <div class="mb-10 reveal">
                 <div class="section-label">Courses</div>
-                <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Learn With Me</h2>
-                <p class="muted mt-3">I offer mentorship and practical, skills-based courses. Pick the course you want, then message me on WhatsApp and I will share the details.</p>
+                <h2 class="h2 text-4xl sm:text-5xl mt-3">Learn<br><span class="lime">with me.</span></h2>
+                <p class="muted mt-4 max-w-2xl">I offer mentorship and practical, skills-based courses. Pick the course you want, then message me on WhatsApp and I will share the details.</p>
             </div>
 
             <div id="courseGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
@@ -611,29 +717,45 @@ app = <span class="f">FastAPI</span>()
     <!-- Contact -->
     <section id="contact" class="py-20">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center mb-14 reveal">
+            <div class="mb-12 reveal">
                 <div class="section-label">Contact</div>
-                <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Let's Work Together</h2>
-                <p class="muted mt-3">Reach out for junior developer roles, backend projects or teaching inquiries.</p>
+                <h2 class="h2 text-4xl sm:text-5xl mt-3">Let's work<br><span class="lime">together.</span></h2>
+                <p class="muted mt-4 max-w-xl">Reach out for software projects, IT support, junior developer roles or teaching inquiries. Fastest reply: WhatsApp.</p>
             </div>
 
             <div class="grid lg:grid-cols-5 gap-6">
-                <div class="lg:col-span-2 space-y-4 reveal">
-                    <a href="mailto:ahmedmuse.am97@gmail.com" class="card card-hover p-5 flex items-center gap-4">
-                        <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
-                        <div class="min-w-0"><div class="muted text-xs">Email</div><div class="text-sm font-bold break-all">ahmedmuse.am97@gmail.com</div></div>
-                    </a>
-                    <a href="tel:+252616186333" class="card card-hover p-5 flex items-center gap-4">
-                        <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
-                        <div><div class="muted text-xs">Call</div><div class="text-sm font-bold">+252 616 186 333</div></div>
-                    </a>
-                    <div class="card p-5 flex items-center gap-4">
+                <div class="lg:col-span-2 space-y-3 reveal">
+                    <a href="https://wa.me/252616186333?text=Salaan%20Ahmed" target="_blank" rel="noopener" class="btn-primary w-full" style="padding: 1.05rem 1.4rem;"><i class="fa-brands fa-whatsapp text-xl"></i> Chat on WhatsApp</a>
+
+                    <div class="card card-hover p-4 flex items-center gap-4">
+                        <a href="mailto:ahmedmuse.am97@gmail.com" class="flex items-center gap-4 min-w-0 flex-1">
+                            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="min-w-0"><div class="mono text-[.62rem] tracking-[.16em] uppercase muted">Email</div><div class="text-sm font-bold break-all">ahmedmuse.am97@gmail.com</div></div>
+                        </a>
+                        <button type="button" class="copy-btn" data-copy="ahmedmuse.am97@gmail.com">Copy</button>
+                    </div>
+                    <div class="card card-hover p-4 flex items-center gap-4">
+                        <a href="tel:+252616186333" class="flex items-center gap-4 min-w-0 flex-1">
+                            <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                            <div><div class="mono text-[.62rem] tracking-[.16em] uppercase muted">Call</div><div class="text-sm font-bold">+252 616 186 333</div></div>
+                        </a>
+                        <button type="button" class="copy-btn" data-copy="+252616186333">Copy</button>
+                    </div>
+                    <div class="card p-4 flex items-center gap-4">
                         <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
-                        <div><div class="muted text-xs">Location</div><div class="text-sm font-bold">Mogadishu, Somalia</div></div>
+                        <div><div class="mono text-[.62rem] tracking-[.16em] uppercase muted">Location</div><div class="text-sm font-bold">Mogadishu, Somalia</div></div>
+                    </div>
+
+                    <div class="social-row pt-2">
+                        <a href="https://github.com/ahmedmuse-dev" target="_blank" rel="noopener" class="social-btn gh" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/axmedmuuse" target="_blank" rel="noopener" class="social-btn in" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.tiktok.com/@ahmedmuse.dev" target="_blank" rel="noopener" class="social-btn tt" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.facebook.com/share/18mFMtkWwA/" target="_blank" rel="noopener" class="social-btn fb" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                     </div>
                 </div>
 
                 <div class="lg:col-span-3 card p-7 sm:p-8 reveal">
+                    <div class="mono text-[.68rem] tracking-[.2em] uppercase muted mb-5">Or send a message</div>
                     <form id="contactForm" class="space-y-4">
                         <div class="grid sm:grid-cols-2 gap-4">
                             <div>
@@ -653,10 +775,10 @@ app = <span class="f">FastAPI</span>()
                             <label for="cMessage" class="block text-xs font-semibold mb-1.5">Message</label>
                             <textarea id="cMessage" rows="5" required placeholder="Write your message here..." class="field" style="resize: none;"></textarea>
                         </div>
-                        <div id="formStatus" class="hidden text-sm p-3 rounded-xl" style="background: rgba(0, 160, 30, .15); color: #4ade80;" role="status">
+                        <div id="formStatus" class="hidden text-sm p-3 rounded-xl" style="background: rgba(182, 242, 60, .12); color: var(--accent);" role="status">
                             Your email app is opening with the message ready to send.
                         </div>
-                        <button type="submit" class="btn-primary w-full justify-center"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                        <button type="submit" class="btn-primary w-full"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
                     </form>
                 </div>
             </div>
@@ -669,10 +791,10 @@ app = <span class="f">FastAPI</span>()
             <div>© <span id="year"></span> Ahmed Muse Farah. All rights reserved.</div>
             <div class="social-row">
                 <a href="https://wa.me/252616186333" target="_blank" rel="noopener" class="social-btn wa" style="width:38px;height:38px;font-size:1rem" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-                <a href="https://www.facebook.com/share/18mFMtkWwA/" target="_blank" rel="noopener" class="social-btn fb" style="width:38px;height:38px;font-size:1rem" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                <a href="https://www.tiktok.com/@ahmedmuse.dev" target="_blank" rel="noopener" class="social-btn tt" style="width:38px;height:38px;font-size:1rem" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
                 <a href="https://github.com/ahmedmuse-dev" target="_blank" rel="noopener" class="social-btn gh" style="width:38px;height:38px;font-size:1rem" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                 <a href="https://www.linkedin.com/in/axmedmuuse" target="_blank" rel="noopener" class="social-btn in" style="width:38px;height:38px;font-size:1rem" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://www.tiktok.com/@ahmedmuse.dev" target="_blank" rel="noopener" class="social-btn tt" style="width:38px;height:38px;font-size:1rem" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://www.facebook.com/share/18mFMtkWwA/" target="_blank" rel="noopener" class="social-btn fb" style="width:38px;height:38px;font-size:1rem" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
             </div>
             <a href="#hero" class="hover:underline">Back to top <i class="fa-solid fa-arrow-up text-[10px]"></i></a>
         </div>
@@ -712,8 +834,17 @@ app = <span class="f">FastAPI</span>()
             menuBtn.setAttribute('aria-expanded', 'false');
         }));
 
+        // Copy buttons
+        document.querySelectorAll('.copy-btn').forEach(btn => btn.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(btn.dataset.copy);
+                const old = btn.textContent; btn.textContent = 'Copied';
+                setTimeout(() => btn.textContent = old, 1500);
+            } catch (e) {}
+        }));
+
         // Typing effect
-        const roles = ['Python Backend Developer', 'FastAPI Engineer', 'Data & AI Enthusiast', 'ICT Instructor & Mentor'];
+        const roles = ['Software Engineer', 'IT Support Specialist', 'Mentor'];
         const typedEl = document.getElementById('typed');
         const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         let r = 0, c = 0, deleting = false, timer = null, heroVisible = true;
@@ -730,7 +861,7 @@ app = <span class="f">FastAPI</span>()
             else { deleting = false; r = (r + 1) % roles.length; schedule(300); }
         }
         if (reduceMotion) {
-            typedEl.textContent = roles[0];
+            typedEl.textContent = roles.join(' · ');
         } else {
             type();
             document.addEventListener('visibilitychange', () => { if (!document.hidden) schedule(100); });
@@ -748,7 +879,7 @@ app = <span class="f">FastAPI</span>()
 
         // Active nav link
         const links = document.querySelectorAll('.nav-link');
-        const sections = ['about', 'experience', 'skills', 'certifications', 'contact'].map(id => document.getElementById(id));
+        const sections = ['about', 'projects', 'experience', 'skills', 'certifications', 'contact'].map(id => document.getElementById(id));
         const spy = new IntersectionObserver((entries) => {
             entries.forEach(e => {
                 if (e.isIntersecting) {
@@ -772,25 +903,25 @@ app = <span class="f">FastAPI</span>()
             setTimeout(() => status.classList.add('hidden'), 5000);
         });
 
-        // Radar chart (forest green theme)
+        // Radar chart (lime theme)
         let chart = null;
         function renderChart() {
             const dark = root.classList.contains('dark');
-            const text = dark ? '#cfe8d5' : '#1f3d2a';
-            const grid = dark ? 'rgba(255,255,255,0.12)' : 'rgba(2,6,14,0.12)';
-            const line = dark ? '#3ddc54' : '#007D10';
+            const text = dark ? '#d4e3cf' : '#26361d';
+            const grid = dark ? 'rgba(255,255,255,0.12)' : 'rgba(11,20,5,0.12)';
+            const line = dark ? '#b6f23c' : '#4d8a00';
             const firstTime = chart === null;
             if (chart) chart.destroy();
             chart = new Chart(document.getElementById('skillsChart').getContext('2d'), {
                 type: 'radar',
                 data: {
-                    labels: ['Python/FastAPI', 'Data Analysis (Pandas)', 'PostgreSQL / SQL', 'React / Next.js', 'DevOps & Git', 'Mentorship & ICT'],
+                    labels: ['Python/FastAPI', 'Data Analysis (Pandas)', 'PostgreSQL / SQL', 'React / Next.js', 'IT Support', 'Mentorship'],
                     datasets: [{
                         label: 'Proficiency Level',
-                        data: [90, 85, 80, 75, 78, 92],
-                        backgroundColor: dark ? 'rgba(0, 160, 30, 0.28)' : 'rgba(0, 125, 16, 0.2)',
+                        data: [90, 85, 80, 75, 85, 92],
+                        backgroundColor: dark ? 'rgba(182, 242, 60, 0.18)' : 'rgba(77, 138, 0, 0.18)',
                         borderColor: line, borderWidth: 2,
-                        pointBackgroundColor: line, pointBorderColor: '#fff'
+                        pointBackgroundColor: line, pointBorderColor: dark ? '#050806' : '#fff'
                     }]
                 },
                 options: {
@@ -798,7 +929,7 @@ app = <span class="f">FastAPI</span>()
                     animation: firstTime ? { duration: 800 } : false,
                     scales: { r: {
                         angleLines: { color: grid }, grid: { color: grid },
-                        pointLabels: { color: text, font: { size: 11, family: 'Inter', weight: '600' } },
+                        pointLabels: { color: text, font: { size: 11, family: 'JetBrains Mono', weight: '500' } },
                         ticks: { display: false, stepSize: 20 },
                         suggestedMin: 0, suggestedMax: 100
                     } },
@@ -838,7 +969,7 @@ app = <span class="f">FastAPI</span>()
                     <div class="course-icon"><i class="${esc(c.icon)}"></i></div>
                     <span class="chip">${esc(c.level)}</span>
                 </div>
-                <h3 class="font-display text-xl font-bold leading-snug">${esc(c.title)}</h3>
+                <h3 class="font-display text-xl leading-snug" style="letter-spacing:-.03em;">${esc(c.title)}</h3>
                 <p class="course-intro mt-3 flex-1">${esc(c.intro)}</p>
                 <div class="mt-5 pt-4 flex justify-end" style="border-top: 1px solid var(--border);">
                     <a href="${waLink(c.title)}" target="_blank" rel="noopener" class="btn-wa-sm">
